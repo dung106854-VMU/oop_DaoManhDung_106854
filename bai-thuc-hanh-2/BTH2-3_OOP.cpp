@@ -402,7 +402,7 @@
             }
             case 8: {
                 string loai_arr[3] = { "Car", "Motorcycle", "Bicycle" };
-                for (int t = 0; t < 3; ++t) {
+                for (int t = 0; t < 3; t++) {
                     int dem = 0; double tong = 0;
                     int d; double s;
                     for (int i = 0; i < so_bai; i++) {
